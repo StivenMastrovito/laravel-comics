@@ -1,8 +1,10 @@
 @extends('layouts.master')
 @php
-    $comics = config('comics');
+ $comics = config('comics')
+
 @endphp
 @section('content')
+<h1>I NOSTRI FUMETTI</h1>
     <div class="grid">
         @foreach ($comics as $comic)
             <x-card>
